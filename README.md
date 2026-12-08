@@ -31,6 +31,8 @@
 
 
 ### 📝 Latest Blog Posts
+- [NUMA Aware OpenStack Architecture with Nova Scheduler](https://www.linkedin.com/pulse/numa-aware-openstack-architecture-nova-scheduler-part-pattnaik-ucwtc/)
+- [Decoding Velero and Restic: A Comprehensive Guide to Backup Sets and Kubernetes Architecture in Action](https://www.linkedin.com/pulse/decoding-velero-restic-comprehensive-guide-backup-sets-pattnaik-fwmsc/)
 - [Understanding Kubernetes Networking](https://www.linkedin.com/pulse/kubernetes-networking-beginners-guide-swadhin-pattnaik-rg3tc/)
 - [HTTP 1.1 vs HTTP 2 vs HTTP 3](https://www.linkedin.com/pulse/http-10-vs-11-20-30-swadhin-pattnaik/)
 
